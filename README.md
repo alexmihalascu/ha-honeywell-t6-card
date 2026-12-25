@@ -2,6 +2,8 @@
 
 Animated Home Assistant Lovelace card for Honeywell T6 and T6R thermostats.
 
+![Honeywell T6 thermostat card while heating, with demo data](screenshot.png)
+
 ## Installation
 
 Add this repository to HACS as a custom **Dashboard** repository and install it.
